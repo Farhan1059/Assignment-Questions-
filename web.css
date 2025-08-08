@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+a {
+    text-decoration: none;
+}
+
+.main-header {
+    background-color: #0093dd;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.main-header h1 {
+    margin-bottom: 10px;
+}
+
+.main-header .btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: 1px solid white;
+    color: white;
+    transition: 0.3s;
+}
+
+.main-header .btn:hover {
+    background-color: white;
+    color: deepskyblue;
+}
+
+.section-light {
+    background-color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.section-light h2 {
+    margin-bottom: 20px;
+}
+
+.section-content {
+    max-width: 900px;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.section-blue {
+    background-color: #0093dd;
+    padding: 40px 20px;
+    color: black;
+    text-align: center;
+}
+
+.boxes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.box {
+    background-color: white;
+    color: black;
+    padding: 20px;
+    width: 250px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+.contact-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    text-align: left;
+}
+
+.contact, .about {
+    /*flex: 1;
+    padding: 20px;
+    min-width: 300px;
+    color: white;*/
+    background-color: #0093dd;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    
+    min-width: 500px;
+}
+
+.main-footer {
+    background-color: dimgrey;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 15px;
+}
+

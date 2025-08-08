@@ -1,0 +1,45 @@
+
+body {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    margin-top: 90px;
+    margin-bottom: 90px;
+    margin-right: 200px;
+    margin-left: 200px;
+    padding: 0px;
+    border: 5px solid brown;
+} 
+
+.box1 {
+    height: 400px;
+    width: 800px;
+    border: 40px solid purple;
+    padding: 0px;
+    margin: 0px;
+    color: white;
+}
+
+.b2 {
+    height: 320px;
+    border: 40px solid green;
+}
+
+.b3 {
+    height: 240px;
+    border: 40px solid yellow;
+}
+
+.b4 {
+    height: 180px;
+    border: 30px solid blue;
+}
+
+.b5 {
+    height: 140px;
+    border: 20px solid red;
+}
+
+.b6 {
+    border: 70px solid black;
+}
